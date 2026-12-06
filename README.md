@@ -29,7 +29,14 @@ el proceso, las decisiones técnicas y el código de la integración (sin creden
 
 El dinero nunca pasa por ASVENTAS: va del banco del cliente a la cuenta del negocio.
 
-<!-- TODO: agregar GIF o video corto del cobro real ($0.01) aquí -->
+## Demo: cobro real de $0.01
+
+| 1. Menú | 2. Cobro pagado | 3. Comprobante del banco | 4. Reporte por CoDi |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/img/01-menu.png" width="200" alt="Menú de ASVENTAS con la opción Cobrar con CoDi"> | <img src="docs/img/02-codi-cobro-pagado.png" width="200" alt="Pantalla de CoDi con el cobro de $0.01 marcado como Pagado"> | <img src="docs/img/03-comprobante-banco.png" width="200" alt="Comprobante CoDi del banco por $0.01, operación aceptada"> | <img src="docs/img/04-reportes-codi.png" width="200" alt="Reportes filtrados por CoDi mostrando $0.01 de ingresos"> |
+| La integración vive en **Integraciones → Cobrar con CoDi**. | El cobro de **$0.01** aparece como **Pagado** (2 dic, 15:40). | El banco confirma la operación CoDi **aceptada** a las 15:40:02. | La venta se guardó sola con método de pago **CoDi** y aparece filtrada en Reportes. |
+
+El pago se hizo a la cuenta de prueba que da Pey.
 
 ## Arquitectura
 
